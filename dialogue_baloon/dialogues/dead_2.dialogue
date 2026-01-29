@@ -1,0 +1,8 @@
+~ start
+Ghost: Woah, look at me! I'm floating!
+Ghost: [speed=0.8][wave]Wheeeeeeeee![/wave]
+- Weeeeeee!
+	Ghost: [wave]WEEEEEEEEE![/wave]
+- (Say Nothing)
+	Ghost: Wow, what a kill-joy...
+=> END

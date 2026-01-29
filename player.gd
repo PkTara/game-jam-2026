@@ -1,0 +1,47 @@
+extends CharacterBody2D
+
+var speed = 400  # speed in pixels/sec
+
+
+@onready var _animated_sprite = $AnimatedSprite2D
+@onready var _interact_ray = $InteractRay
+
+func _physics_process(delta):
+	var direction = Input.get_vector("left", "right", "up", "down")
+	velocity = direction * speed
+	
+ 
+	
+	move_and_slide()
+	
+		
+	
+	
+
+func _input(event: InputEvent) -> void:
+	
+	if event.is_action_pressed("up"):
+		_animated_sprite.play("idle_backward")
+		_interact_ray.rotation = PI
+		
+	if event.is_action_pressed("down"):
+		_animated_sprite.play("idle_forward")
+		_interact_ray.rotation = 0
+		
+	if event.is_action_pressed("left"):
+		_animated_sprite.play("idle_tilt")
+		_animated_sprite.flip_h = true
+		_interact_ray.rotation = PI/2
+		
+		
+	if event.is_action_pressed("right"):
+		_animated_sprite.play("idle_tilt")
+		_animated_sprite.flip_h = false
+		_interact_ray.rotation = 3 * PI/2
+	
+	
+		
+	
+		
+
+	#move_and_slide()

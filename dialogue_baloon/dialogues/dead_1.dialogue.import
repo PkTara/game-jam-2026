@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cvejy12pvlcnk"
+path="res://.godot/imported/dead_1.dialogue-6892554919ec58555307bf80a4dd109d.tres"
+
+[deps]
+
+source_file="res://dialogue_baloon/dialogues/dead_1.dialogue"
+dest_files=["res://.godot/imported/dead_1.dialogue-6892554919ec58555307bf80a4dd109d.tres"]
+
+[params]
+
+defaults=true
