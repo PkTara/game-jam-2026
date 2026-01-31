@@ -1,0 +1,290 @@
+[gd_scene load_steps=35 format=3 uid="uid://8pqnlfj2onmo"]
+
+[ext_resource type="Script" uid="uid://dr678wmxwvsx6" path="res://dog.gd" id="1_0s2ls"]
+[ext_resource type="Texture2D" uid="uid://cxornjr4os68p" path="res://Assets/Dog_medium.png" id="2_0s2ls"]
+[ext_resource type="Script" uid="uid://blx1nk4v5gnx4" path="res://Interact/interactable.gd" id="3_r04qd"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ngebd"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(0, 190, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jurjn"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(60, 190, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6vfhn"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(120, 190, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pq3vt"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(180, 190, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ad4jp"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(0, 76, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lyo8i"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(60, 76, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jqx0s"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(120, 76, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dunbu"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(180, 76, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dfh6p"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(240, 76, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_40pg0"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(0, 114, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_f7ihl"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(60, 114, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ajdef"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(120, 114, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7eam8"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(0, 152, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_adqrp"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(60, 152, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_w7638"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(120, 152, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ek13i"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(180, 152, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rdt2k"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(0, 0, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7qbp2"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(60, 0, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wo3ie"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(120, 0, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t6ae3"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(180, 0, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vvjb5"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(0, 38, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3vusp"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(60, 38, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tccuf"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(120, 38, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pxl77"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(180, 38, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ht74v"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(240, 38, 60, 38)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_btakq"]
+atlas = ExtResource("2_0s2ls")
+region = Rect2(300, 38, 60, 38)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_k31tv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ngebd")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jurjn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6vfhn")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pq3vt")
+}],
+"loop": true,
+"name": &"idle",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ad4jp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lyo8i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jqx0s")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dunbu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dfh6p")
+}],
+"loop": true,
+"name": &"run",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_40pg0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_f7ihl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ajdef")
+}],
+"loop": true,
+"name": &"sit",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7eam8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_adqrp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_w7638")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ek13i")
+}],
+"loop": true,
+"name": &"sit_wag",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rdt2k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7qbp2")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wo3ie")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t6ae3")
+}],
+"loop": true,
+"name": &"wag",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vvjb5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3vusp")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tccuf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pxl77")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ht74v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_btakq")
+}],
+"loop": true,
+"name": &"walk",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_b26j0"]
+radius = 25.0
+height = 64.0
+
+[sub_resource type="Environment" id="Environment_x4uhy"]
+background_mode = 3
+glow_enabled = true
+glow_blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_x4uhy"]
+interpolation_mode = 2
+offsets = PackedFloat32Array(0, 0.44666666, 1)
+colors = PackedColorArray(1, 1, 1, 1, 0.70666665, 0.70666665, 0.70666665, 1, 0, 0, 0, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_wpjgy"]
+gradient = SubResource("Gradient_x4uhy")
+fill = 1
+fill_from = Vector2(0.5046729, 0.5046729)
+fill_to = Vector2(0.89252335, 0.85046726)
+
+[node name="Dog" type="CharacterBody2D"]
+script = ExtResource("1_0s2ls")
+movement_speed = 80.0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_k31tv")
+animation = &"idle"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 7)
+shape = SubResource("CapsuleShape2D_b26j0")
+debug_color = Color(0, 0.60038817, 0.70000815, 0.50200003)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_x4uhy")
+
+[node name="PointLight2D" type="PointLight2D" parent="."]
+energy = 0.2
+texture = SubResource("GradientTexture2D_wpjgy")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="."]
+path_desired_distance = 5.0
+target_desired_distance = 5.0
+path_postprocessing = 1
+avoidance_enabled = true
+debug_use_custom = true
+debug_path_custom_color = Color(0.53384006, 0.23699251, 0.19609803, 1)
+
+[node name="Interact" type="AnimatableBody2D" parent="." node_paths=PackedStringArray("follow_node")]
+collision_layer = 2
+collision_mask = 2
+script = ExtResource("3_r04qd")
+follow_node = NodePath("..")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Interact"]
+position = Vector2(0, 7)
+shape = SubResource("CapsuleShape2D_b26j0")
+debug_color = Color(0, 0.60038817, 0.70000815, 0.50200003)
+
+[node name="Name" type="Label" parent="."]
+offset_left = -24.0
+offset_top = -58.0
+offset_right = 22.0
+offset_bottom = -35.0
+text = "Ghost"
+horizontal_alignment = 1
+
+[connection signal="velocity_computed" from="NavigationAgent2D" to="." method="_on_velocity_computed"]

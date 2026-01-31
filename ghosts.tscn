@@ -113,7 +113,7 @@ path_desired_distance = 5.0
 target_desired_distance = 5.0
 path_postprocessing = 1
 avoidance_enabled = true
-debug_enabled = true
+radius = 50.0
 debug_use_custom = true
 debug_path_custom_color = Color(0.53384006, 0.23699251, 0.19609803, 1)
 
@@ -127,5 +127,13 @@ follow_node = NodePath("..")
 position = Vector2(0, 7)
 shape = SubResource("CapsuleShape2D_b26j0")
 debug_color = Color(0, 0.60038817, 0.70000815, 0.50200003)
+
+[node name="Name" type="Label" parent="."]
+offset_left = -24.0
+offset_top = -58.0
+offset_right = 22.0
+offset_bottom = -35.0
+text = "Ghost"
+horizontal_alignment = 1
 
 [connection signal="velocity_computed" from="NavigationAgent2D" to="." method="_on_velocity_computed"]

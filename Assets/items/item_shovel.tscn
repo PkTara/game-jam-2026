@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://hdidfxcsuayj"]
+
+[ext_resource type="Script" uid="uid://chp5awqrry8j2" path="res://Assets/items/item_shovel.gd" id="1_pvlid"]
+
+[node name="Shovel" type="Node2D"]
+script = ExtResource("1_pvlid")

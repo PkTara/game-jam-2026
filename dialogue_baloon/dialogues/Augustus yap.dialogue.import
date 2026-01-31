@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://ci1tin46xv4p3"
+path="res://.godot/imported/Augustus yap.dialogue-cd6efbbc99b52e04893eb23a9a7962f3.tres"
+
+[deps]
+
+source_file="res://dialogue_baloon/dialogues/Augustus yap.dialogue"
+dest_files=["res://.godot/imported/Augustus yap.dialogue-cd6efbbc99b52e04893eb23a9a7962f3.tres"]
+
+[params]
+
+defaults=true

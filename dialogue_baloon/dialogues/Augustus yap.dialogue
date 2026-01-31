@@ -1,0 +1,16 @@
+~ start
+Ghost: hello... I am Augustus...
+Augustus: OR AM I ?????
+- You're very strange for a dead guy
+	Augustus: and you're strange because you're talking to dead people
+	Augustus: L + ratio
+- What are you on??
+	Augustus: I am on ghist crack, I would give you some but it would pass right through you ...
+	Augustus: I mean... You could try to eat some?
+	- Take ghost crack
+		[i]you take the ghost crack, you feel very cold[/i]
+		Augustus: neat, come back tomorrow for some more
+	- Abstain
+		Augustus: valid, this shit is HARD
+		Augustus: although if you changed your mind... I'm always offering...
+=> END

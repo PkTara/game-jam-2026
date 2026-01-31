@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://b8gkiwayb86bp"]
+
+[ext_resource type="Script" uid="uid://cjyt1mljdvhbl" path="res://grave_manager.gd" id="1_y4xok"]
+
+[node name="GraveManager" type="Node2D"]
+script = ExtResource("1_y4xok")
+
+[node name="Graves" type="Node2D" parent="."]

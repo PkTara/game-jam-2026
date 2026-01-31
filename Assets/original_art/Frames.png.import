@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dqflxgvqt1544"
-path="res://.godot/imported/Grave(1).png-2aad14c04f2f17ca7433835e5b3d87d8.ctex"
+uid="uid://dqyddvehp0ew5"
+path="res://.godot/imported/Frames.png-8c64db056b979644b3a6d29edd8ac297.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Grave(1).png"
-dest_files=["res://.godot/imported/Grave(1).png-2aad14c04f2f17ca7433835e5b3d87d8.ctex"]
+source_file="res://Assets/original_art/Frames.png"
+dest_files=["res://.godot/imported/Frames.png-8c64db056b979644b3a6d29edd8ac297.ctex"]
 
 [params]
 

@@ -1,6 +1,7 @@
 extends RayCast2D
 
 @onready var prompt = $Prompt
+@onready var ray = $RayCast2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -8,8 +9,8 @@ func _ready() -> void:
 
 func _physics_process(delta: float) -> void:
 	prompt.text = ""
-	if is_colliding():
-		var collider = get_collider()
+	if ray.is_colliding():
+		var collider = ray.get_collider()
 		if collider is Interactable:
 			prompt.text = collider.prompt_message
 			
@@ -19,6 +20,8 @@ func _physics_process(delta: float) -> void:
 		#else:
 			#prompt.text="Press [E] To Interact"
 		
+func set_ray_rotation(angle):
+	ray.rotation = angle
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

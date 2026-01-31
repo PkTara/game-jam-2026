@@ -22,22 +22,22 @@ func _input(event: InputEvent) -> void:
 	
 	if event.is_action_pressed("up"):
 		_animated_sprite.play("idle_backward")
-		_interact_ray.rotation = PI
+		_interact_ray.set_ray_rotation( PI)
 		
 	if event.is_action_pressed("down"):
 		_animated_sprite.play("idle_forward")
-		_interact_ray.rotation = 0
+		_interact_ray.set_ray_rotation( 0)
 		
 	if event.is_action_pressed("left"):
 		_animated_sprite.play("idle_tilt")
 		_animated_sprite.flip_h = true
-		_interact_ray.rotation = PI/2
+		_interact_ray.set_ray_rotation( PI/2)
 		
 		
 	if event.is_action_pressed("right"):
 		_animated_sprite.play("idle_tilt")
 		_animated_sprite.flip_h = false
-		_interact_ray.rotation = 3 * PI/2
+		_interact_ray.set_ray_rotation( 3 * PI/2)
 	
 	
 		

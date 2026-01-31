@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cxcfhg88u03sg"
-path="res://.godot/imported/Grave.png-68aab3095fc70bf65e7f94012a4fa237.ctex"
+path="res://.godot/imported/Grave.png-0d09c8e4ea64757359f89b972a4f5b64.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Grave.png"
-dest_files=["res://.godot/imported/Grave.png-68aab3095fc70bf65e7f94012a4fa237.ctex"]
+source_file="res://Assets/original_art/Grave.png"
+dest_files=["res://.godot/imported/Grave.png-0d09c8e4ea64757359f89b972a4f5b64.ctex"]
 
 [params]
 

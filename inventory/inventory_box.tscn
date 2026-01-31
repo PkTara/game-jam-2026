@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://qbldouqystfx"]
+
+[ext_resource type="Script" uid="uid://bhyaa2gv2gaqn" path="res://inventory/inventory_box.gd" id="1_itkku"]
+
+[sub_resource type="Theme" id="Theme_j1d4m"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_itkku"]
+bg_color = Color(0.6, 0.6, 0.6, 0.5803922)
+
+[node name="Inventory_Slot" type="PanelContainer"]
+custom_minimum_size = Vector2(128, 128)
+theme = SubResource("Theme_j1d4m")
+theme_override_styles/panel = SubResource("StyleBoxFlat_itkku")
+script = ExtResource("1_itkku")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(64, 64)
