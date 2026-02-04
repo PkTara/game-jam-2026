@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dlqrac8nfq44l"
+path="res://.godot/imported/keeper_1.dialogue-02faaa679951a0302dc01d79b44dab3b.tres"
+
+[deps]
+
+source_file="res://dialogue_baloon/dialogues/keeper_1.dialogue"
+dest_files=["res://.godot/imported/keeper_1.dialogue-02faaa679951a0302dc01d79b44dab3b.tres"]
+
+[params]
+
+defaults=true

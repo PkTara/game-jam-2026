@@ -18,11 +18,12 @@ func set_item(item : Item):
 func set_sprite(sprite : Texture2D):
 	$Sprite2D.texture = sprite
 
-func set_active():
-	modulate =Color(0.812, 0.141, 0.124, 1.0)
+func set_active(state : bool):
+	if state:
+		modulate =Color(0.812, 0.141, 0.124, 1.0)
+	else:
+		modulate = Color(1.0, 1.0, 1.0, 1.0)
 	
-func set_unactive():
-	modulate = Color(1.0, 1.0, 1.0, 1.0)
 	
 	
 func toggle_active(state: bool):

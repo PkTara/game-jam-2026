@@ -1,9 +1,11 @@
 ~ start
-Ghost: Hi I'm nathan!
-Ghost: But in the streets they call me...
-Ghost: [wave] the NEEDLE [/wave]
-- what?
-	Ghost: its because i loved sewing :D
-- that's rad
-	Ghost: I'm a murderer :3
+Nathan: [[Hi|Hello|Howdy]], this is some dialogue.
+Nathan: Here are some choices.
+- First one
+	Nathan: You picked the first one.
+- Second one
+	Nathan: You picked the second one.
+- Start again => start
+- End the conversation => END
+Nathan: For more information see the online documentation.
 => END

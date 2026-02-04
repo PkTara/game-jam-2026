@@ -1,0 +1,250 @@
+[gd_scene load_steps=7 format=3 uid="uid://dwl4mtmn8df6m"]
+
+[ext_resource type="Script" uid="uid://nrw05n63db1v" path="res://UI/morgue_shop.gd" id="1_fil42"]
+[ext_resource type="PackedScene" uid="uid://dc7ycjtypaq3q" path="res://UI/DeadSkullSlot.tscn" id="2_dmbmi"]
+[ext_resource type="Texture2D" uid="uid://cap3ca1pyb22x" path="res://icon.svg" id="2_p1egk"]
+
+[sub_resource type="Gradient" id="Gradient_p1egk"]
+offsets = PackedFloat32Array(0, 0.9830508)
+colors = PackedColorArray(0.4045111, 0.40451115, 0.4045111, 1, 0.39308518, 0.3930856, 0.39308533, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_fncg4"]
+gradient = SubResource("Gradient_p1egk")
+fill_from = Vector2(1, 0.54395604)
+fill_to = Vector2(0, 0.5494506)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_fncg4"]
+texture = SubResource("GradientTexture2D_fncg4")
+modulate_color = Color(0.4392157, 0.4392157, 0.4392157, 1)
+
+[node name="MorgueShop" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_fil42")
+
+[node name="Panel" type="PanelContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxTexture_fncg4")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.1
+anchor_top = 0.1
+anchor_right = 0.9
+anchor_bottom = 0.9
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="THE MORGUE" type="Label" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+theme_override_font_sizes/font_size = 57
+text = "THE MORGUE"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/HBoxContainer/HBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(30, 50)
+layout_mode = 2
+size_flags_horizontal = 10
+size_flags_vertical = 4
+color = Color(0.46441504, 0.10710001, 0.63, 1)
+
+[node name="Souls" type="Label" parent="VBoxContainer/HBoxContainer/HBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 7
+text = "Souls"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "0000ml"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+size_flags_stretch_ratio = 3.0
+theme_override_constants/separation = 43
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/separation = 15
+
+[node name="Panel" type="PanelContainer" parent="VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Sprite2D" type="TextureRect" parent="VBoxContainer/HBoxContainer2/VBoxContainer/Panel"]
+layout_mode = 2
+texture = ExtResource("2_p1egk")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2/VBoxContainer"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+
+[node name="Questions" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Name" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Questions"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Name:"
+
+[node name="Age" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Questions"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Age:"
+
+[node name="Name2" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Questions"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "DOB:"
+
+[node name="Age2" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Questions"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "DOD:"
+
+[node name="Age3" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Questions"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Cost:"
+
+[node name="Answers" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 2.0
+
+[node name="Name" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Answers"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Diego Armando"
+
+[node name="Age" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Answers"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "33"
+
+[node name="Name2" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Answers"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Feb 17th 1985"
+
+[node name="Age2" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Answers"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "Feb 10th 2017"
+
+[node name="Age3" type="Label" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer/HBoxContainer/Answers"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 25
+text = "4200ml"
+
+[node name="Button" type="Button" parent="VBoxContainer/HBoxContainer2/VBoxContainer/VBoxContainer"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+text = "BUY BODY"
+
+[node name="HBoxContainer" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2"]
+layout_mode = 2
+theme_override_constants/separation = 24
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/HBoxContainer2/HBoxContainer"]
+layout_mode = 2
+size_flags_horizontal = 3
+columns = 3
+
+[node name="Panel" parent="VBoxContainer/HBoxContainer2/HBoxContainer/GridContainer" instance=ExtResource("2_dmbmi")]
+layout_mode = 2
+
+[node name="Panel2" parent="VBoxContainer/HBoxContainer2/HBoxContainer/GridContainer" instance=ExtResource("2_dmbmi")]
+layout_mode = 2
+
+[node name="Panel3" parent="VBoxContainer/HBoxContainer2/HBoxContainer/GridContainer" instance=ExtResource("2_dmbmi")]
+layout_mode = 2
+
+[node name="Panel4" parent="VBoxContainer/HBoxContainer2/HBoxContainer/GridContainer" instance=ExtResource("2_dmbmi")]
+layout_mode = 2
+
+[node name="Panel5" parent="VBoxContainer/HBoxContainer2/HBoxContainer/GridContainer" instance=ExtResource("2_dmbmi")]
+layout_mode = 2
+
+[node name="Panel6" parent="VBoxContainer/HBoxContainer2/HBoxContainer/GridContainer" instance=ExtResource("2_dmbmi")]
+layout_mode = 2
+
+[node name="Panel7" parent="VBoxContainer/HBoxContainer2/HBoxContainer/GridContainer" instance=ExtResource("2_dmbmi")]
+layout_mode = 2
+
+[node name="Panel8" parent="VBoxContainer/HBoxContainer2/HBoxContainer/GridContainer" instance=ExtResource("2_dmbmi")]
+layout_mode = 2
+dead_person = null
+
+[node name="Panel9" parent="VBoxContainer/HBoxContainer2/HBoxContainer/GridContainer" instance=ExtResource("2_dmbmi")]
+layout_mode = 2
+dead_person = null
+
+[node name="HBoxContainer" type="VBoxContainer" parent="VBoxContainer/HBoxContainer2/HBoxContainer"]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/HBoxContainer2/HBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/HBoxContainer2/HBoxContainer/HBoxContainer/HBoxContainer"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(4.3317677e-06, 0.57179993, 0.10295809, 1)
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer2/HBoxContainer/HBoxContainer/HBoxContainer"]
+layout_mode = 2
+text = "Fresh"
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/HBoxContainer2/HBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/HBoxContainer2/HBoxContainer/HBoxContainer/HBoxContainer2"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0.64073116, 0.41643795, 0.060778983, 1)
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer2/HBoxContainer/HBoxContainer/HBoxContainer2"]
+layout_mode = 2
+text = "Decaying"
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="VBoxContainer/HBoxContainer2/HBoxContainer/HBoxContainer"]
+layout_mode = 2
+
+[node name="ColorRect" type="ColorRect" parent="VBoxContainer/HBoxContainer2/HBoxContainer/HBoxContainer/HBoxContainer3"]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+color = Color(0.5199936, 0.113261275, 0.0034111226, 1)
+
+[node name="Label" type="Label" parent="VBoxContainer/HBoxContainer2/HBoxContainer/HBoxContainer/HBoxContainer3"]
+layout_mode = 2
+text = "Beyond Saving"

@@ -1,0 +1,25 @@
+~ start
+Grave Stone: Here lies Simon, 1823-1974
+Grave Stone: ...
+Grave Stone: The earth in front of the grave starts to shake
+Grave Stone: A skeletal hand appears
+Grave Stone: It gives you a cheerful wave, before starting to claw more dirt to cover itself...
+Grave Stone: It looks like this might take a while... If only there was some way to help...
+- help
+	Grave Stone: The hand gives you a thumbs up, before retracting back into the fresh earth
+- watch
+	Grave Stone: It keeps clawing for a while, before stopping and pointing a single finger at you.
+	Grave Stone: The finger continues to point at you, even while the hand rectracts back into the earth.
+- give it some encouragement
+	Grave Stone: Energised by your words, the hand speeds up. After a minute it seems happy, or about as happy as a hand can seem, and retracts back into the earth.
+- start digging it up
+	Grave Stone: The hand sassily slaps your wrist, and immediately shrinks back into the cold earth.
+- start pulling it out
+	Grave Stone: You pull the hand up, but you never seem to reach it's elbow. Not because you haven't pulled enough out yet, but because the forearm just seems infinitely long.
+	Grave Stone: After about 3 meters, there is no end in sight.
+	- keep going
+		Grave Stone: With a final push, you manage to pull the arm fully out. You let go in surprise, and the arm lands on its hand. You notice that there is in fact no body attached.
+		Grave Stone: It seems this grave houses a single, 3 meter bone arm from, presumably, 1823.
+	- let go
+		Grave Stone: The arm falls to the ground, and slowly starts to pull itself back into the earth. After about a minute, all of the arm you pulled is back under the grave, and the hand disappears.
+=> END

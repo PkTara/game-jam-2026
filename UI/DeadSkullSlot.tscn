@@ -1,0 +1,17 @@
+[gd_scene load_steps=4 format=3 uid="uid://dc7ycjtypaq3q"]
+
+[ext_resource type="Texture2D" uid="uid://d1c68okwgls56" path="res://Assets/skull.png" id="1_sgxjn"]
+[ext_resource type="Script" uid="uid://cotqohpo2t5rq" path="res://UI/dead_skull_slot.gd" id="1_v0kwb"]
+[ext_resource type="Resource" uid="uid://cqe0gafn8t7mh" path="res://resources/larry.tres" id="2_d5biq"]
+
+[node name="Dead_Skull_Button" type="Button"]
+custom_minimum_size = Vector2(100, 100)
+offset_right = 100.0
+offset_bottom = 100.0
+script = ExtResource("1_v0kwb")
+dead_person = ExtResource("2_d5biq")
+
+[node name="skull_sprite" type="Sprite2D" parent="."]
+position = Vector2(47, 49)
+scale = Vector2(0.15, 0.15)
+texture = ExtResource("1_sgxjn")

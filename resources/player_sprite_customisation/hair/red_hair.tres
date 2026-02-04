@@ -1,0 +1,65 @@
+[gd_resource type="SpriteFrames" script_class="Sprite_Hair" load_steps=9 format=3 uid="uid://bs02xtnp31bdi"]
+
+[ext_resource type="Texture2D" uid="uid://bla6ad5ef08xm" path="res://Assets/Free Base by Cozy Fae/idle/hair/free_hair_medium_red_idle.png" id="1_28kj5"]
+[ext_resource type="Script" uid="uid://cspclulr7v5fo" path="res://Sprite_Hair.gd" id="2_pf5u5"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jtyjq"]
+atlas = ExtResource("1_28kj5")
+region = Rect2(0, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_3ysmx"]
+atlas = ExtResource("1_28kj5")
+region = Rect2(32, 64, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_incnt"]
+atlas = ExtResource("1_28kj5")
+region = Rect2(0, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lmgor"]
+atlas = ExtResource("1_28kj5")
+region = Rect2(32, 0, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8hcdu"]
+atlas = ExtResource("1_28kj5")
+region = Rect2(0, 32, 32, 32)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p3ud8"]
+atlas = ExtResource("1_28kj5")
+region = Rect2(32, 32, 32, 32)
+
+[resource]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jtyjq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_3ysmx")
+}],
+"loop": true,
+"name": &"idle_backward",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_incnt")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lmgor")
+}],
+"loop": true,
+"name": &"idle_forward",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8hcdu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p3ud8")
+}],
+"loop": true,
+"name": &"idle_tilt",
+"speed": 5.0
+}]
+script = ExtResource("2_pf5u5")

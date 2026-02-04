@@ -1,19 +1,46 @@
-[gd_scene load_steps=3 format=3 uid="uid://cfpshmm04nwqp"]
+[gd_scene load_steps=7 format=3 uid="uid://cfpshmm04nwqp"]
 
-[ext_resource type="Script" uid="uid://7bwtsev8jddd" path="res://grave.gd" id="1_hhqs3"]
+[ext_resource type="Script" uid="uid://7bwtsev8jddd" path="res://Scripts/grave.gd" id="1_hhqs3"]
+[ext_resource type="Texture2D" uid="uid://dqflxgvqt1544" path="res://Assets/original_art/Grave(1).png" id="2_ickoy"]
+[ext_resource type="PackedScene" uid="uid://gyjfs66ac4vm" path="res://interactable.tscn" id="3_n376b"]
+[ext_resource type="Resource" uid="uid://4ss238t3p226" path="res://dialogue_baloon/dialogues/grave_1.dialogue" id="4_q36hm"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hhqs3"]
 size = Vector2(89, 101)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mcrwq"]
+size = Vector2(63, 100)
 
 [node name="Grave" type="Node2D"]
 script = ExtResource("1_hhqs3")
 
 [node name="Name" type="Label" parent="."]
-offset_right = 40.0
-offset_bottom = 23.0
+offset_left = -25.0
+offset_top = -56.0
+offset_right = 27.0
+offset_bottom = -33.0
+text = "GRAVE"
+horizontal_alignment = 1
 
 [node name="Area2D" type="Area2D" parent="."]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D"]
 position = Vector2(1.5, 34.5)
 shape = SubResource("RectangleShape2D_hhqs3")
+
+[node name="ghost_slot" type="Node2D" parent="."]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="."]
+
+[node name="Sprite2D" type="Sprite2D" parent="StaticBody2D"]
+position = Vector2(3, -81)
+texture = ExtResource("2_ickoy")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D"]
+position = Vector2(2.5, -72)
+shape = SubResource("RectangleShape2D_mcrwq")
+
+[node name="Interact" parent="StaticBody2D" instance=ExtResource("3_n376b")]
+position = Vector2(1, -81.99999)
+scale = Vector2(1, 1.535169)
+dialogue_resource = ExtResource("4_q36hm")

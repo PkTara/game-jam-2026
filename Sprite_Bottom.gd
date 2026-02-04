@@ -1,0 +1,2 @@
+extends SpriteFrames
+class_name Sprite_Bottom

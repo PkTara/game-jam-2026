@@ -1,0 +1,13 @@
+~ start
+
+if GameState.has_met_keeper == false
+	Old Keeper: Me? I'm an old old keeper... I've been here for nearing a milenia
+	Old Keeper: I've seen many keepers come and go in my time. Strangely, none stick around and bury themselves here.
+	Old Keeper: [i](which I understand. sometimes the residents can be annoying. And picky.)[/i]
+	Old Keeper: Anyway, to our shop! What would you like to buy?
+	set GameState.has_met_keeper = true
+else:
+	% Old Keeper: Lookin' for more bodies?
+	% Old Keeper: Hello again, hope the weather's been treating you nicely
+	do GameState.test_func("hello!")
+=> END

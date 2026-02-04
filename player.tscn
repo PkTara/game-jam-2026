@@ -1,8 +1,14 @@
-[gd_scene load_steps=13 format=3 uid="uid://bue6vlqev031r"]
+[gd_scene load_steps=21 format=3 uid="uid://bue6vlqev031r"]
 
 [ext_resource type="Texture2D" uid="uid://b6if4msymr6tk" path="res://Assets/Free Base by Cozy Fae/idle/skin/free_base_03_idle.png" id="1_4flbx"]
-[ext_resource type="Script" uid="uid://cyn38tf1hspf4" path="res://player.gd" id="1_onrkg"]
+[ext_resource type="Script" uid="uid://cyn38tf1hspf4" path="res://Scripts/player.gd" id="1_onrkg"]
+[ext_resource type="SpriteFrames" uid="uid://dh8w2gdycqnud" path="res://resources/ghosts.tres" id="2_b26j0"]
 [ext_resource type="PackedScene" uid="uid://ceductgwodavh" path="res://Interact/interact_ray.tscn" id="3_i3pqv"]
+[ext_resource type="SpriteFrames" uid="uid://c540csia7jxeu" path="res://resources/player_sprite_customisation/hair/yellow_hair.tres" id="3_n7ghd"]
+[ext_resource type="Texture2D" uid="uid://weodt6cfcs4t" path="res://Assets/original_art/Coffin.png" id="4_hqtel"]
+[ext_resource type="SpriteFrames" uid="uid://bkwty615gnruj" path="res://resources/player_sprite_customisation/top/blue_top.tres" id="4_nvl01"]
+[ext_resource type="SpriteFrames" uid="uid://cte8tties12ux" path="res://resources/player_sprite_customisation/bottom/bottom.tres" id="5_ivps1"]
+[ext_resource type="Script" uid="uid://ilnk5tjbmtdj" path="res://Scripts/coffin_place.gd" id="5_sweqy"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_onrkg"]
 atlas = ExtResource("1_4flbx")
@@ -71,14 +77,50 @@ height = 66.0
 [sub_resource type="CircleShape2D" id="CircleShape2D_i3pqv"]
 radius = 69.00725
 
+[sub_resource type="AtlasTexture" id="AtlasTexture_dw050"]
+atlas = ExtResource("4_hqtel")
+region = Rect2(0, 128, 64, 128)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_b26j0"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_dw050")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
 [node name="Player" type="CharacterBody2D"]
+platform_on_leave = 2
 script = ExtResource("1_onrkg")
+
+[node name="All_Sprites" type="Node2D" parent="."]
+modulate = Color(0.32448208, 1.5790963, 1.5790963, 0.34901962)
+scale = Vector2(4, 4)
+
+[node name="Skin" type="AnimatedSprite2D" parent="All_Sprites"]
+modulate = Color(2.107, 2.107, 2.107, 0.707)
+sprite_frames = ExtResource("2_b26j0")
+animation = &"idle_forward"
+
+[node name="Hair" type="AnimatedSprite2D" parent="All_Sprites"]
+sprite_frames = ExtResource("3_n7ghd")
+animation = &"idle_forward"
+
+[node name="Top" type="AnimatedSprite2D" parent="All_Sprites"]
+sprite_frames = ExtResource("4_nvl01")
+animation = &"idle_backward"
+
+[node name="Bottom" type="AnimatedSprite2D" parent="All_Sprites"]
+sprite_frames = ExtResource("5_ivps1")
+animation = &"idle_backward"
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_dw050")
-animation = &"idle_backward"
-frame_progress = 0.23113738
+animation = &"idle_forward"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
 position = Vector2(0, 7)
@@ -92,3 +134,17 @@ collision_mask = 2
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Interacting"]
 shape = SubResource("CircleShape2D_i3pqv")
+
+[node name="Item_Equip" type="Sprite2D" parent="."]
+position = Vector2(-19, 18)
+scale = Vector2(0.36474586, 0.36474586)
+flip_h = true
+
+[node name="Coffin_Equip" type="AnimatedSprite2D" parent="."]
+visible = false
+position = Vector2(9.000001, -63.000008)
+rotation = -1.5608042
+sprite_frames = SubResource("SpriteFrames_b26j0")
+
+[node name="Coffin_Place" type="Node2D" parent="Coffin_Equip"]
+script = ExtResource("5_sweqy")

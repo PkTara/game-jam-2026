@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://4ss238t3p226"
+path="res://.godot/imported/grave_1.dialogue-33ea214b9076acb931ed65e2599cadda.tres"
+
+[deps]
+
+source_file="res://dialogue_baloon/dialogues/grave_1.dialogue"
+dest_files=["res://.godot/imported/grave_1.dialogue-33ea214b9076acb931ed65e2599cadda.tres"]
+
+[params]
+
+defaults=true

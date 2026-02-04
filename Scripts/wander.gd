@@ -1,12 +1,10 @@
-extends CharacterBody2D
+extends Node2D
 
-@export var movement_speed: float = 40.0
-@onready var navigation_agent: NavigationAgent2D = get_node("NavigationAgent2D")
-@onready var _animated_sprite: AnimatedSprite2D = get_node("AnimatedSprite2D")
 
-@export var dialogue_resource : Resource = load("res://dialogue_baloon/dialogues/default.dialogue")
-@onready var ghost_name : String = "Ghost"
-@onready var name_label : Label = $Name
+@onready var entity = get_parent()
+@onready var movement_speed = entity.movement_speed
+@onready var navigation_agent: NavigationAgent2D = entity.get_node("NavigationAgent2D")
+
 
 @export_group("Wander Attributes")
 @export var wander_range : int = 400
@@ -16,12 +14,8 @@ extends CharacterBody2D
 var rng = RandomNumberGenerator.new()
 func _ready() -> void:
 	navigation_agent.velocity_computed.connect(Callable(_on_velocity_computed))
-	if dialogue_resource: $Interact.dialogue_resource = dialogue_resource
-	
-	if name:
-		ghost_name = name
-	name_label.text = ghost_name
-	#set_movement_target(Vector2(1000,0))
+
+
 
 func set_movement_target(movement_target: Vector2):
 	navigation_agent.set_target_position(movement_target)
@@ -44,7 +38,7 @@ func navigate():
 			is_wander_timer_active = false
 
 	var next_path_position: Vector2 = navigation_agent.get_next_path_position()
-	var new_velocity: Vector2 = global_position.direction_to(next_path_position) * movement_speed
+	var new_velocity: Vector2 = entity.global_position.direction_to(next_path_position) * movement_speed
 	if navigation_agent.avoidance_enabled:
 		navigation_agent.set_velocity(new_velocity)
 	else:
@@ -61,30 +55,15 @@ func _input(event: InputEvent) -> void:
 		pass
 		
 	
-	
-func animation_tilt(velocity):
 
-	if velocity.y > 0:
-		_animated_sprite.play("idle_forward")
-		
-	if velocity.y < 0:
-		_animated_sprite.play("idle_backward")
-		
-	if velocity.x < 0:
-		_animated_sprite.play("idle_tilt")
-		_animated_sprite.flip_h = true
-		
-	if velocity.x > 0:
-		_animated_sprite.play("idle_tilt")
-		_animated_sprite.flip_h = false	
 		
 
 		
 
 func _on_velocity_computed(safe_velocity: Vector2):
-	velocity = safe_velocity
+	entity.velocity = safe_velocity
 	
-	animation_tilt(velocity)
+	entity.animation_tilt(entity.velocity)
 		
 	
-	move_and_slide()
+	entity.move_and_slide()

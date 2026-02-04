@@ -1,8 +1,7 @@
-extends CanvasModulate
+extends Control
 
-var time:float = 0.0
-@export var gradient:GradientTexture1D
-@export var duration_of_day = 10
+
+@export var body_slots = [] 
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -11,9 +10,12 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
-	time += delta
+	pass
 	
+
+
+func _input(event: InputEvent) -> void:
 	
-	var value = (sin((time/duration_of_day) - PI / 2) + 1.0) / 2.0
-	self.color = gradient.gradient.sample(value)
-	
+	if event.is_action_pressed("ui_cancel"):
+		visible = false
+		

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://blb4up0fty0ox"
+path="res://.godot/imported/dog_2.dialogue-7c9b008dac93737bb76c610328db6648.tres"
+
+[deps]
+
+source_file="res://dialogue_baloon/dialogues/dog_2.dialogue"
+dest_files=["res://.godot/imported/dog_2.dialogue-7c9b008dac93737bb76c610328db6648.tres"]
+
+[params]
+
+defaults=true

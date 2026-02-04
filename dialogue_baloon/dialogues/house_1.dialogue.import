@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://f65rw0gqn1gh"
+path="res://.godot/imported/house_1.dialogue-04fc8d4d58cfc373fe10821a229d7f39.tres"
+
+[deps]
+
+source_file="res://dialogue_baloon/dialogues/house_1.dialogue"
+dest_files=["res://.godot/imported/house_1.dialogue-04fc8d4d58cfc373fe10821a229d7f39.tres"]
+
+[params]
+
+defaults=true

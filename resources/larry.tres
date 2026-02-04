@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="Dead_Person" load_steps=3 format=3 uid="uid://cqe0gafn8t7mh"]
+
+[ext_resource type="Script" uid="uid://dkoen2mjfjg3q" path="res://resources/dead_person.gd" id="1_yv7qj"]
+[ext_resource type="Texture2D" uid="uid://bmg0rba0jt6rb" path="res://UI/pngegg.png" id="2_d4oyj"]
+
+[resource]
+script = ExtResource("1_yv7qj")
+first_name = "Larry"
+second_name = "Peterson"
+DOB = "15th July 1950"
+DOD = "20th Jan 2021"
+age = "70"
+cost = 20
+picture_frame = ExtResource("2_d4oyj")
+sprite = ExtResource("2_d4oyj")

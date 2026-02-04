@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://bsqegih8sn2b6"]
+
+[ext_resource type="Script" uid="uid://bhuv61m4o1gv0" path="res://follow.gd" id="1_esdab"]
+
+[node name="Follow" type="Node2D"]
+script = ExtResource("1_esdab")

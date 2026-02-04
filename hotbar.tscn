@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://bf85l3lxw33tj"]
 
-[ext_resource type="Script" uid="uid://bihr531ailw4h" path="res://hotbar.gd" id="1_mjyg7"]
+[ext_resource type="Script" uid="uid://bihr531ailw4h" path="res://Scripts/hotbar.gd" id="1_mjyg7"]
 
 [node name="Hotbar" type="CanvasLayer"]
 script = ExtResource("1_mjyg7")

@@ -1,0 +1,20 @@
+[gd_scene load_steps=5 format=3 uid="uid://cul25uka13vle"]
+
+[ext_resource type="Script" uid="uid://b7202nxcnbl68" path="res://Scripts/game_state.gd" id="1_kmf7j"]
+[ext_resource type="PackedScene" uid="uid://dwl4mtmn8df6m" path="res://UI/MorgueShop.tscn" id="2_8aisa"]
+[ext_resource type="Script" uid="uid://c262xgkck6s0h" path="res://Scripts/doggie_love.gd" id="3_p5ncq"]
+[ext_resource type="PackedScene" uid="uid://27d4w8weq8qs" path="res://UI/day_tracker.tscn" id="4_rf8ds"]
+
+[node name="GameState" type="CanvasLayer"]
+script = ExtResource("1_kmf7j")
+has_met_keeper = true
+
+[node name="MorgueShop" parent="." instance=ExtResource("2_8aisa")]
+process_mode = 3
+visible = false
+z_index = 100
+
+[node name="DoggieLove" type="Node2D" parent="."]
+script = ExtResource("3_p5ncq")
+
+[node name="DayTracker" parent="." instance=ExtResource("4_rf8ds")]

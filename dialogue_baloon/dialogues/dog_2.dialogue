@@ -1,0 +1,20 @@
+~ start
+Dog: Aoooooooooooo!
+- [i] Look behind you [\i]
+	There's nothing there. The dog seems to be howling at nothing.
+- [i] Pet doggie [\i]
+	set GameState.DoggieScript.love_counter += 1
+	match GameState.DoggieScript.love_counter
+		when 1
+			Dog: Arr Arrr! [i] ( Ahh... Do that again... ) [/i]
+		when 2
+			Dog: (wags tail vigerously) [i] (and again, and again!) [/i]
+		when >= 3
+			AWOOFAWOOFAWOOFFFF! [i]( I will follow you anywhere, master )[/i]
+			do GameState.DoggieScript.give_dog_follow()
+	
+	
+	
+	
+- Woof Woof!
+=> END

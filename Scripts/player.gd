@@ -16,6 +16,12 @@ func _physics_process(delta):
 	
 		
 	
+func set_animation(animation_name : String):
+	_animated_sprite.play(animation_name)
+	
+func equipt_item(item_texture : Texture2D):
+	$Item_Equip.texture = item_texture
+		
 	
 
 func _input(event: InputEvent) -> void:
@@ -39,9 +45,3 @@ func _input(event: InputEvent) -> void:
 		_animated_sprite.flip_h = false
 		_interact_ray.set_ray_rotation( 3 * PI/2)
 	
-	
-		
-	
-		
-
-	#move_and_slide()
